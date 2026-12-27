@@ -1,0 +1,301 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 970 415" width="970" height="415" role="img" aria-labelledby="title desc">
+<title id="title">How a deeper search changes White’s choice</title>
+<desc id="desc">At depth one Nd2 and Nf3 tie. At depth two the best line starts with Nf3. At depth three the top line is Nh3 Na6 Nd2. The board shows the same position for all three searches.</desc>
+<rect x="0" y="0" width="970" height="415" rx="0" fill="#fdfaf4" stroke="none" stroke-width="1"/>
+<text x="42" y="32" text-anchor="start" font-size="23" font-family="Times New Roman, Liberation Serif, serif" fill="#312820" font-weight="bold">White to move</text>
+<text x="23" y="74" text-anchor="middle" font-size="16" font-family="Consolas, Liberation Mono, monospace" fill="#312820">8</text>
+<text x="62" y="387" text-anchor="middle" font-size="16" font-family="Consolas, Liberation Mono, monospace" fill="#312820">a</text>
+<rect x="42" y="48" width="40" height="40" rx="0" fill="#f0e4cf" stroke="none" stroke-width="1"/>
+<g transform="translate(43 50)">
+<path d="M9 27L13 22V13L9 11V5H13V9H17V5H21V9H25V5H29V11L25 13V22L29 27Z" fill="#312820" stroke="#312820" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M13 14 L25 14" fill="none" stroke="#fffcf0" stroke-width="1.4" stroke-linejoin="round"/>
+<path d="M9 27H29L31 31H7Z" fill="#312820" stroke="#312820" stroke-width="1.4" stroke-linejoin="round"/>
+</g>
+<rect x="82" y="48" width="40" height="40" rx="0" fill="#b09b80" stroke="none" stroke-width="1"/>
+<g transform="translate(83 50)">
+<path d="M10 27Q10 23 20 13L10 20L6 17L13 8L13 3L18 6Q29 6 29 27Z" fill="#312820" stroke="#312820" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="14" cy="11" r="1.4" fill="#fffcf0" stroke="none" stroke-width="1"/>
+<path d="M20 9 Q26 12 26 23" fill="none" stroke="#fffcf0" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M9 27H29L31 31H7Z" fill="#312820" stroke="#312820" stroke-width="1.4" stroke-linejoin="round"/>
+</g>
+<rect x="122" y="48" width="40" height="40" rx="0" fill="#f0e4cf" stroke="none" stroke-width="1"/>
+<g transform="translate(123 50)">
+<path d="M9 27L16 20Q8 16 19 5Q30 16 22 20L29 27Z" fill="#312820" stroke="#312820" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="19" cy="5" r="2.2" fill="#312820" stroke="#312820" stroke-width="1.3"/>
+<path d="M23 10 L18 15" fill="none" stroke="#fffcf0" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M9 27H29L31 31H7Z" fill="#312820" stroke="#312820" stroke-width="1.4" stroke-linejoin="round"/>
+</g>
+<rect x="162" y="48" width="40" height="40" rx="0" fill="#b09b80" stroke="none" stroke-width="1"/>
+<g transform="translate(163 50)">
+<path d="M11 27L6 10L14 17L13 7L19 16L25 7L24 17L32 10L27 27Z" fill="#312820" stroke="#312820" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="6" cy="10" r="2" fill="#312820" stroke="#312820" stroke-width="1"/>
+<circle cx="13" cy="7" r="2" fill="#312820" stroke="#312820" stroke-width="1"/>
+<circle cx="25" cy="7" r="2" fill="#312820" stroke="#312820" stroke-width="1"/>
+<circle cx="32" cy="10" r="2" fill="#312820" stroke="#312820" stroke-width="1"/>
+<path d="M11 22 L27 22" fill="none" stroke="#fffcf0" stroke-width="1.4" stroke-linejoin="round"/>
+<path d="M9 27H29L31 31H7Z" fill="#312820" stroke="#312820" stroke-width="1.4" stroke-linejoin="round"/>
+</g>
+<rect x="202" y="48" width="40" height="40" rx="0" fill="#f0e4cf" stroke="none" stroke-width="1"/>
+<g transform="translate(203 50)">
+<path d="M12 27Q-2 6 15 14L19 9L23 14Q40 6 26 27Z" fill="#312820" stroke="#312820" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M19 2V10M15 5H23" fill="none" stroke="#312820" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M11 22 L27 22" fill="none" stroke="#fffcf0" stroke-width="1.4" stroke-linejoin="round"/>
+<path d="M9 27H29L31 31H7Z" fill="#312820" stroke="#312820" stroke-width="1.4" stroke-linejoin="round"/>
+</g>
+<rect x="242" y="48" width="40" height="40" rx="0" fill="#b09b80" stroke="none" stroke-width="1"/>
+<rect x="282" y="48" width="40" height="40" rx="0" fill="#f0e4cf" stroke="none" stroke-width="1"/>
+<g transform="translate(283 50)">
+<path d="M10 27Q10 23 20 13L10 20L6 17L13 8L13 3L18 6Q29 6 29 27Z" fill="#312820" stroke="#312820" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="14" cy="11" r="1.4" fill="#fffcf0" stroke="none" stroke-width="1"/>
+<path d="M20 9 Q26 12 26 23" fill="none" stroke="#fffcf0" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M9 27H29L31 31H7Z" fill="#312820" stroke="#312820" stroke-width="1.4" stroke-linejoin="round"/>
+</g>
+<rect x="322" y="48" width="40" height="40" rx="0" fill="#b09b80" stroke="none" stroke-width="1"/>
+<g transform="translate(323 50)">
+<path d="M9 27L13 22V13L9 11V5H13V9H17V5H21V9H25V5H29V11L25 13V22L29 27Z" fill="#312820" stroke="#312820" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M13 14 L25 14" fill="none" stroke="#fffcf0" stroke-width="1.4" stroke-linejoin="round"/>
+<path d="M9 27H29L31 31H7Z" fill="#312820" stroke="#312820" stroke-width="1.4" stroke-linejoin="round"/>
+</g>
+<text x="23" y="114" text-anchor="middle" font-size="16" font-family="Consolas, Liberation Mono, monospace" fill="#312820">7</text>
+<text x="102" y="387" text-anchor="middle" font-size="16" font-family="Consolas, Liberation Mono, monospace" fill="#312820">b</text>
+<rect x="42" y="88" width="40" height="40" rx="0" fill="#b09b80" stroke="none" stroke-width="1"/>
+<g transform="translate(43 90)">
+<path d="M10 27Q15 26 16 17 A6 6 0 1 1 22 17 Q23 26 28 27Z" fill="#312820" stroke="#312820" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M9 27H29L31 31H7Z" fill="#312820" stroke="#312820" stroke-width="1.4" stroke-linejoin="round"/>
+</g>
+<rect x="82" y="88" width="40" height="40" rx="0" fill="#f0e4cf" stroke="none" stroke-width="1"/>
+<g transform="translate(83 90)">
+<path d="M10 27Q15 26 16 17 A6 6 0 1 1 22 17 Q23 26 28 27Z" fill="#312820" stroke="#312820" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M9 27H29L31 31H7Z" fill="#312820" stroke="#312820" stroke-width="1.4" stroke-linejoin="round"/>
+</g>
+<rect x="122" y="88" width="40" height="40" rx="0" fill="#b09b80" stroke="none" stroke-width="1"/>
+<rect x="162" y="88" width="40" height="40" rx="0" fill="#f0e4cf" stroke="none" stroke-width="1"/>
+<g transform="translate(163 90)">
+<path d="M10 27Q15 26 16 17 A6 6 0 1 1 22 17 Q23 26 28 27Z" fill="#312820" stroke="#312820" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M9 27H29L31 31H7Z" fill="#312820" stroke="#312820" stroke-width="1.4" stroke-linejoin="round"/>
+</g>
+<rect x="202" y="88" width="40" height="40" rx="0" fill="#b09b80" stroke="none" stroke-width="1"/>
+<rect x="242" y="88" width="40" height="40" rx="0" fill="#f0e4cf" stroke="none" stroke-width="1"/>
+<g transform="translate(243 90)">
+<path d="M10 27Q15 26 16 17 A6 6 0 1 1 22 17 Q23 26 28 27Z" fill="#312820" stroke="#312820" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M9 27H29L31 31H7Z" fill="#312820" stroke="#312820" stroke-width="1.4" stroke-linejoin="round"/>
+</g>
+<rect x="282" y="88" width="40" height="40" rx="0" fill="#b09b80" stroke="none" stroke-width="1"/>
+<rect x="322" y="88" width="40" height="40" rx="0" fill="#f0e4cf" stroke="none" stroke-width="1"/>
+<g transform="translate(323 90)">
+<path d="M10 27Q15 26 16 17 A6 6 0 1 1 22 17 Q23 26 28 27Z" fill="#312820" stroke="#312820" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M9 27H29L31 31H7Z" fill="#312820" stroke="#312820" stroke-width="1.4" stroke-linejoin="round"/>
+</g>
+<text x="23" y="154" text-anchor="middle" font-size="16" font-family="Consolas, Liberation Mono, monospace" fill="#312820">6</text>
+<text x="142" y="387" text-anchor="middle" font-size="16" font-family="Consolas, Liberation Mono, monospace" fill="#312820">c</text>
+<rect x="42" y="128" width="40" height="40" rx="0" fill="#f0e4cf" stroke="none" stroke-width="1"/>
+<rect x="82" y="128" width="40" height="40" rx="0" fill="#b09b80" stroke="none" stroke-width="1"/>
+<rect x="122" y="128" width="40" height="40" rx="0" fill="#f0e4cf" stroke="none" stroke-width="1"/>
+<g transform="translate(123 130)">
+<path d="M10 27Q15 26 16 17 A6 6 0 1 1 22 17 Q23 26 28 27Z" fill="#312820" stroke="#312820" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M9 27H29L31 31H7Z" fill="#312820" stroke="#312820" stroke-width="1.4" stroke-linejoin="round"/>
+</g>
+<rect x="162" y="128" width="40" height="40" rx="0" fill="#b09b80" stroke="none" stroke-width="1"/>
+<g transform="translate(163 130)">
+<path d="M9 27L16 20Q8 16 19 5Q30 16 22 20L29 27Z" fill="#312820" stroke="#312820" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="19" cy="5" r="2.2" fill="#312820" stroke="#312820" stroke-width="1.3"/>
+<path d="M23 10 L18 15" fill="none" stroke="#fffcf0" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M9 27H29L31 31H7Z" fill="#312820" stroke="#312820" stroke-width="1.4" stroke-linejoin="round"/>
+</g>
+<rect x="202" y="128" width="40" height="40" rx="0" fill="#f0e4cf" stroke="none" stroke-width="1"/>
+<rect x="242" y="128" width="40" height="40" rx="0" fill="#b09b80" stroke="none" stroke-width="1"/>
+<rect x="282" y="128" width="40" height="40" rx="0" fill="#f0e4cf" stroke="none" stroke-width="1"/>
+<rect x="322" y="128" width="40" height="40" rx="0" fill="#b09b80" stroke="none" stroke-width="1"/>
+<text x="23" y="194" text-anchor="middle" font-size="16" font-family="Consolas, Liberation Mono, monospace" fill="#312820">5</text>
+<text x="182" y="387" text-anchor="middle" font-size="16" font-family="Consolas, Liberation Mono, monospace" fill="#312820">d</text>
+<rect x="42" y="168" width="40" height="40" rx="0" fill="#b09b80" stroke="none" stroke-width="1"/>
+<rect x="82" y="168" width="40" height="40" rx="0" fill="#f0e4cf" stroke="none" stroke-width="1"/>
+<rect x="122" y="168" width="40" height="40" rx="0" fill="#b09b80" stroke="none" stroke-width="1"/>
+<rect x="162" y="168" width="40" height="40" rx="0" fill="#f0e4cf" stroke="none" stroke-width="1"/>
+<rect x="202" y="168" width="40" height="40" rx="0" fill="#b09b80" stroke="none" stroke-width="1"/>
+<g transform="translate(203 170)">
+<path d="M10 27Q15 26 16 17 A6 6 0 1 1 22 17 Q23 26 28 27Z" fill="#312820" stroke="#312820" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M9 27H29L31 31H7Z" fill="#312820" stroke="#312820" stroke-width="1.4" stroke-linejoin="round"/>
+</g>
+<rect x="242" y="168" width="40" height="40" rx="0" fill="#f0e4cf" stroke="none" stroke-width="1"/>
+<rect x="282" y="168" width="40" height="40" rx="0" fill="#b09b80" stroke="none" stroke-width="1"/>
+<g transform="translate(283 170)">
+<path d="M10 27Q15 26 16 17 A6 6 0 1 1 22 17 Q23 26 28 27Z" fill="#312820" stroke="#312820" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M9 27H29L31 31H7Z" fill="#312820" stroke="#312820" stroke-width="1.4" stroke-linejoin="round"/>
+</g>
+<rect x="322" y="168" width="40" height="40" rx="0" fill="#f0e4cf" stroke="none" stroke-width="1"/>
+<text x="23" y="234" text-anchor="middle" font-size="16" font-family="Consolas, Liberation Mono, monospace" fill="#312820">4</text>
+<text x="222" y="387" text-anchor="middle" font-size="16" font-family="Consolas, Liberation Mono, monospace" fill="#312820">e</text>
+<rect x="42" y="208" width="40" height="40" rx="0" fill="#f0e4cf" stroke="none" stroke-width="1"/>
+<rect x="82" y="208" width="40" height="40" rx="0" fill="#b09b80" stroke="none" stroke-width="1"/>
+<rect x="122" y="208" width="40" height="40" rx="0" fill="#f0e4cf" stroke="none" stroke-width="1"/>
+<rect x="162" y="208" width="40" height="40" rx="0" fill="#b09b80" stroke="none" stroke-width="1"/>
+<rect x="202" y="208" width="40" height="40" rx="0" fill="#f0e4cf" stroke="none" stroke-width="1"/>
+<rect x="242" y="208" width="40" height="40" rx="0" fill="#b09b80" stroke="none" stroke-width="1"/>
+<rect x="282" y="208" width="40" height="40" rx="0" fill="#f0e4cf" stroke="none" stroke-width="1"/>
+<g transform="translate(283 210)">
+<path d="M10 27Q15 26 16 17 A6 6 0 1 1 22 17 Q23 26 28 27Z" fill="#fffcf0" stroke="#312820" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M9 27H29L31 31H7Z" fill="#fffcf0" stroke="#312820" stroke-width="1.4" stroke-linejoin="round"/>
+</g>
+<rect x="322" y="208" width="40" height="40" rx="0" fill="#b09b80" stroke="none" stroke-width="1"/>
+<text x="23" y="274" text-anchor="middle" font-size="16" font-family="Consolas, Liberation Mono, monospace" fill="#312820">3</text>
+<text x="262" y="387" text-anchor="middle" font-size="16" font-family="Consolas, Liberation Mono, monospace" fill="#312820">f</text>
+<rect x="42" y="248" width="40" height="40" rx="0" fill="#b09b80" stroke="none" stroke-width="1"/>
+<rect x="82" y="248" width="40" height="40" rx="0" fill="#f0e4cf" stroke="none" stroke-width="1"/>
+<rect x="122" y="248" width="40" height="40" rx="0" fill="#b09b80" stroke="none" stroke-width="1"/>
+<g transform="translate(123 250)">
+<path d="M10 27Q15 26 16 17 A6 6 0 1 1 22 17 Q23 26 28 27Z" fill="#fffcf0" stroke="#312820" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M9 27H29L31 31H7Z" fill="#fffcf0" stroke="#312820" stroke-width="1.4" stroke-linejoin="round"/>
+</g>
+<rect x="162" y="248" width="40" height="40" rx="0" fill="#f0e4cf" stroke="none" stroke-width="1"/>
+<g transform="translate(163 250)">
+<path d="M10 27Q15 26 16 17 A6 6 0 1 1 22 17 Q23 26 28 27Z" fill="#fffcf0" stroke="#312820" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M9 27H29L31 31H7Z" fill="#fffcf0" stroke="#312820" stroke-width="1.4" stroke-linejoin="round"/>
+</g>
+<rect x="202" y="248" width="40" height="40" rx="0" fill="#b09b80" stroke="none" stroke-width="1"/>
+<g transform="translate(203 250)">
+<path d="M10 27Q15 26 16 17 A6 6 0 1 1 22 17 Q23 26 28 27Z" fill="#fffcf0" stroke="#312820" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M9 27H29L31 31H7Z" fill="#fffcf0" stroke="#312820" stroke-width="1.4" stroke-linejoin="round"/>
+</g>
+<rect x="242" y="248" width="40" height="40" rx="0" fill="#f5c94b" stroke="none" stroke-width="1"/>
+<circle cx="262" cy="268" r="5" fill="#674b16" stroke="none" stroke-width="1"/>
+<rect x="282" y="248" width="40" height="40" rx="0" fill="#b09b80" stroke="none" stroke-width="1"/>
+<rect x="322" y="248" width="40" height="40" rx="0" fill="#f5c94b" stroke="none" stroke-width="1"/>
+<circle cx="342" cy="268" r="5" fill="#674b16" stroke="none" stroke-width="1"/>
+<text x="23" y="314" text-anchor="middle" font-size="16" font-family="Consolas, Liberation Mono, monospace" fill="#312820">2</text>
+<text x="302" y="387" text-anchor="middle" font-size="16" font-family="Consolas, Liberation Mono, monospace" fill="#312820">g</text>
+<rect x="42" y="288" width="40" height="40" rx="0" fill="#f0e4cf" stroke="none" stroke-width="1"/>
+<g transform="translate(43 290)">
+<path d="M10 27Q15 26 16 17 A6 6 0 1 1 22 17 Q23 26 28 27Z" fill="#fffcf0" stroke="#312820" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M9 27H29L31 31H7Z" fill="#fffcf0" stroke="#312820" stroke-width="1.4" stroke-linejoin="round"/>
+</g>
+<rect x="82" y="288" width="40" height="40" rx="0" fill="#b09b80" stroke="none" stroke-width="1"/>
+<g transform="translate(83 290)">
+<path d="M10 27Q15 26 16 17 A6 6 0 1 1 22 17 Q23 26 28 27Z" fill="#fffcf0" stroke="#312820" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M9 27H29L31 31H7Z" fill="#fffcf0" stroke="#312820" stroke-width="1.4" stroke-linejoin="round"/>
+</g>
+<rect x="122" y="288" width="40" height="40" rx="0" fill="#f0e4cf" stroke="none" stroke-width="1"/>
+<rect x="162" y="288" width="40" height="40" rx="0" fill="#f5c94b" stroke="none" stroke-width="1"/>
+<circle cx="182" cy="308" r="5" fill="#674b16" stroke="none" stroke-width="1"/>
+<rect x="202" y="288" width="40" height="40" rx="0" fill="#f0e4cf" stroke="none" stroke-width="1"/>
+<rect x="242" y="288" width="40" height="40" rx="0" fill="#b09b80" stroke="none" stroke-width="1"/>
+<g transform="translate(243 290)">
+<path d="M10 27Q15 26 16 17 A6 6 0 1 1 22 17 Q23 26 28 27Z" fill="#fffcf0" stroke="#312820" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M9 27H29L31 31H7Z" fill="#fffcf0" stroke="#312820" stroke-width="1.4" stroke-linejoin="round"/>
+</g>
+<rect x="282" y="288" width="40" height="40" rx="0" fill="#f0e4cf" stroke="none" stroke-width="1"/>
+<rect x="322" y="288" width="40" height="40" rx="0" fill="#b09b80" stroke="none" stroke-width="1"/>
+<g transform="translate(323 290)">
+<path d="M10 27Q15 26 16 17 A6 6 0 1 1 22 17 Q23 26 28 27Z" fill="#fffcf0" stroke="#312820" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M9 27H29L31 31H7Z" fill="#fffcf0" stroke="#312820" stroke-width="1.4" stroke-linejoin="round"/>
+</g>
+<text x="23" y="354" text-anchor="middle" font-size="16" font-family="Consolas, Liberation Mono, monospace" fill="#312820">1</text>
+<text x="342" y="387" text-anchor="middle" font-size="16" font-family="Consolas, Liberation Mono, monospace" fill="#312820">h</text>
+<rect x="42" y="328" width="40" height="40" rx="0" fill="#b09b80" stroke="none" stroke-width="1"/>
+<g transform="translate(43 330)">
+<path d="M9 27L13 22V13L9 11V5H13V9H17V5H21V9H25V5H29V11L25 13V22L29 27Z" fill="#fffcf0" stroke="#312820" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M13 14 L25 14" fill="none" stroke="#312820" stroke-width="1.4" stroke-linejoin="round"/>
+<path d="M9 27H29L31 31H7Z" fill="#fffcf0" stroke="#312820" stroke-width="1.4" stroke-linejoin="round"/>
+</g>
+<rect x="82" y="328" width="40" height="40" rx="0" fill="#f0e4cf" stroke="none" stroke-width="1"/>
+<g transform="translate(83 330)">
+<path d="M10 27Q10 23 20 13L10 20L6 17L13 8L13 3L18 6Q29 6 29 27Z" fill="#fffcf0" stroke="#312820" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="14" cy="11" r="1.4" fill="#312820" stroke="none" stroke-width="1"/>
+<path d="M20 9 Q26 12 26 23" fill="none" stroke="#312820" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M9 27H29L31 31H7Z" fill="#fffcf0" stroke="#312820" stroke-width="1.4" stroke-linejoin="round"/>
+</g>
+<rect x="122" y="328" width="40" height="40" rx="0" fill="#b09b80" stroke="none" stroke-width="1"/>
+<g transform="translate(123 330)">
+<path d="M9 27L16 20Q8 16 19 5Q30 16 22 20L29 27Z" fill="#fffcf0" stroke="#312820" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="19" cy="5" r="2.2" fill="#fffcf0" stroke="#312820" stroke-width="1.3"/>
+<path d="M23 10 L18 15" fill="none" stroke="#312820" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M9 27H29L31 31H7Z" fill="#fffcf0" stroke="#312820" stroke-width="1.4" stroke-linejoin="round"/>
+</g>
+<rect x="162" y="328" width="40" height="40" rx="0" fill="#f0e4cf" stroke="none" stroke-width="1"/>
+<g transform="translate(163 330)">
+<path d="M11 27L6 10L14 17L13 7L19 16L25 7L24 17L32 10L27 27Z" fill="#fffcf0" stroke="#312820" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="6" cy="10" r="2" fill="#fffcf0" stroke="#312820" stroke-width="1"/>
+<circle cx="13" cy="7" r="2" fill="#fffcf0" stroke="#312820" stroke-width="1"/>
+<circle cx="25" cy="7" r="2" fill="#fffcf0" stroke="#312820" stroke-width="1"/>
+<circle cx="32" cy="10" r="2" fill="#fffcf0" stroke="#312820" stroke-width="1"/>
+<path d="M11 22 L27 22" fill="none" stroke="#312820" stroke-width="1.4" stroke-linejoin="round"/>
+<path d="M9 27H29L31 31H7Z" fill="#fffcf0" stroke="#312820" stroke-width="1.4" stroke-linejoin="round"/>
+</g>
+<rect x="202" y="328" width="40" height="40" rx="0" fill="#b09b80" stroke="none" stroke-width="1"/>
+<g transform="translate(203 330)">
+<path d="M12 27Q-2 6 15 14L19 9L23 14Q40 6 26 27Z" fill="#fffcf0" stroke="#312820" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M19 2V10M15 5H23" fill="none" stroke="#312820" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M11 22 L27 22" fill="none" stroke="#312820" stroke-width="1.4" stroke-linejoin="round"/>
+<path d="M9 27H29L31 31H7Z" fill="#fffcf0" stroke="#312820" stroke-width="1.4" stroke-linejoin="round"/>
+</g>
+<rect x="242" y="328" width="40" height="40" rx="0" fill="#f0e4cf" stroke="none" stroke-width="1"/>
+<g transform="translate(243 330)">
+<path d="M9 27L16 20Q8 16 19 5Q30 16 22 20L29 27Z" fill="#fffcf0" stroke="#312820" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="19" cy="5" r="2.2" fill="#fffcf0" stroke="#312820" stroke-width="1.3"/>
+<path d="M23 10 L18 15" fill="none" stroke="#312820" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M9 27H29L31 31H7Z" fill="#fffcf0" stroke="#312820" stroke-width="1.4" stroke-linejoin="round"/>
+</g>
+<rect x="282" y="328" width="40" height="40" rx="0" fill="#b09b80" stroke="none" stroke-width="1"/>
+<g transform="translate(283 330)">
+<path d="M10 27Q10 23 20 13L10 20L6 17L13 8L13 3L18 6Q29 6 29 27Z" fill="#fffcf0" stroke="#312820" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="14" cy="11" r="1.4" fill="#312820" stroke="none" stroke-width="1"/>
+<path d="M20 9 Q26 12 26 23" fill="none" stroke="#312820" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M9 27H29L31 31H7Z" fill="#fffcf0" stroke="#312820" stroke-width="1.4" stroke-linejoin="round"/>
+</g>
+<rect x="322" y="328" width="40" height="40" rx="0" fill="#f0e4cf" stroke="none" stroke-width="1"/>
+<g transform="translate(323 330)">
+<path d="M9 27L13 22V13L9 11V5H13V9H17V5H21V9H25V5H29V11L25 13V22L29 27Z" fill="#fffcf0" stroke="#312820" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M13 14 L25 14" fill="none" stroke="#312820" stroke-width="1.4" stroke-linejoin="round"/>
+<path d="M9 27H29L31 31H7Z" fill="#fffcf0" stroke="#312820" stroke-width="1.4" stroke-linejoin="round"/>
+</g>
+<rect x="42" y="48" width="320" height="320" rx="0" fill="none" stroke="#6e5944" stroke-width="1.3"/>
+<text x="441" y="36" text-anchor="middle" font-size="20" font-family="Times New Roman, Liberation Serif, serif" fill="#312820" font-weight="bold">Depth</text>
+<text x="533" y="36" text-anchor="middle" font-size="20" font-family="Times New Roman, Liberation Serif, serif" fill="#312820" font-weight="bold">White</text>
+<text x="641" y="36" text-anchor="middle" font-size="20" font-family="Times New Roman, Liberation Serif, serif" fill="#312820" font-weight="bold">Black</text>
+<text x="750" y="36" text-anchor="middle" font-size="20" font-family="Times New Roman, Liberation Serif, serif" fill="#312820" font-weight="bold">White</text>
+<text x="887" y="36" text-anchor="middle" font-size="20" font-family="Times New Roman, Liberation Serif, serif" fill="#312820" font-weight="bold">Score</text>
+<path d="M404 52 L944 52" fill="none" stroke="#9b8c77" stroke-width="1" stroke-linejoin="round"/>
+<text x="441" y="99" text-anchor="middle" font-size="23" font-family="Times New Roman, Liberation Serif, serif" fill="#312820" font-weight="bold">1</text>
+<rect x="502" y="55" width="62" height="31" rx="2" fill="#ffe9a0" stroke="none" stroke-width="1"/>
+<text x="533" y="77" text-anchor="middle" font-size="20" font-family="Consolas, Liberation Mono, monospace" fill="#312820" font-weight="bold">Nd2</text>
+<text x="887" y="77" text-anchor="middle" font-size="19" font-family="Consolas, Liberation Mono, monospace" fill="#312820" font-weight="bold">+17</text>
+<rect x="502" y="91" width="62" height="31" rx="2" fill="#ffe9a0" stroke="none" stroke-width="1"/>
+<text x="533" y="113" text-anchor="middle" font-size="20" font-family="Consolas, Liberation Mono, monospace" fill="#312820" font-weight="bold">Nf3</text>
+<text x="887" y="113" text-anchor="middle" font-size="19" font-family="Consolas, Liberation Mono, monospace" fill="#312820" font-weight="bold">+17</text>
+<path d="M404 152 L944 152" fill="none" stroke="#9b8c77" stroke-width="1" stroke-linejoin="round"/>
+<text x="441" y="199" text-anchor="middle" font-size="23" font-family="Times New Roman, Liberation Serif, serif" fill="#312820" font-weight="bold">2</text>
+<rect x="502" y="155" width="62" height="31" rx="2" fill="#ffe9a0" stroke="none" stroke-width="1"/>
+<text x="533" y="177" text-anchor="middle" font-size="20" font-family="Consolas, Liberation Mono, monospace" fill="#312820" font-weight="bold">Nf3</text>
+<path d="M572 171 L599 171" fill="none" stroke="#312820" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M605 171 L599 173.88 L599 168.12 Z" fill="#312820" stroke="#312820" stroke-width="1" stroke-linejoin="round"/>
+<text x="641" y="177" text-anchor="middle" font-size="20" font-family="Consolas, Liberation Mono, monospace" fill="#312820" font-weight="bold">Na6</text>
+<text x="887" y="177" text-anchor="middle" font-size="19" font-family="Consolas, Liberation Mono, monospace" fill="#312820" font-weight="bold">−7</text>
+<rect x="502" y="191" width="62" height="31" rx="2" fill="#eee6d8" stroke="none" stroke-width="1"/>
+<text x="533" y="213" text-anchor="middle" font-size="20" font-family="Consolas, Liberation Mono, monospace" fill="#736652">Nd2</text>
+<path d="M572 207 L599 207" fill="none" stroke="#736652" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M605 207 L599 209.88 L599 204.12 Z" fill="#736652" stroke="#736652" stroke-width="1" stroke-linejoin="round"/>
+<text x="641" y="213" text-anchor="middle" font-size="20" font-family="Consolas, Liberation Mono, monospace" fill="#736652">Ne7</text>
+<text x="887" y="213" text-anchor="middle" font-size="19" font-family="Consolas, Liberation Mono, monospace" fill="#736652">−31</text>
+<path d="M404 252 L944 252" fill="none" stroke="#9b8c77" stroke-width="1" stroke-linejoin="round"/>
+<text x="441" y="299" text-anchor="middle" font-size="23" font-family="Times New Roman, Liberation Serif, serif" fill="#312820" font-weight="bold">3</text>
+<rect x="502" y="255" width="62" height="31" rx="2" fill="#ffe9a0" stroke="none" stroke-width="1"/>
+<text x="533" y="277" text-anchor="middle" font-size="20" font-family="Consolas, Liberation Mono, monospace" fill="#312820" font-weight="bold">Nh3</text>
+<path d="M572 271 L599 271" fill="none" stroke="#312820" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M605 271 L599 273.88 L599 268.12 Z" fill="#312820" stroke="#312820" stroke-width="1" stroke-linejoin="round"/>
+<text x="641" y="277" text-anchor="middle" font-size="20" font-family="Consolas, Liberation Mono, monospace" fill="#312820" font-weight="bold">Na6</text>
+<path d="M680 271 L707 271" fill="none" stroke="#312820" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M713 271 L707 273.88 L707 268.12 Z" fill="#312820" stroke="#312820" stroke-width="1" stroke-linejoin="round"/>
+<text x="749" y="277" text-anchor="middle" font-size="20" font-family="Consolas, Liberation Mono, monospace" fill="#312820" font-weight="bold">Nd2</text>
+<text x="887" y="277" text-anchor="middle" font-size="19" font-family="Consolas, Liberation Mono, monospace" fill="#312820" font-weight="bold">+17</text>
+<rect x="502" y="291" width="62" height="31" rx="2" fill="#eee6d8" stroke="none" stroke-width="1"/>
+<text x="533" y="313" text-anchor="middle" font-size="20" font-family="Consolas, Liberation Mono, monospace" fill="#736652">Nf3</text>
+<path d="M572 307 L599 307" fill="none" stroke="#736652" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M605 307 L599 309.88 L599 304.12 Z" fill="#736652" stroke="#736652" stroke-width="1" stroke-linejoin="round"/>
+<text x="641" y="313" text-anchor="middle" font-size="20" font-family="Consolas, Liberation Mono, monospace" fill="#736652">Nh6</text>
+<path d="M680 307 L707 307" fill="none" stroke="#736652" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M713 307 L707 309.88 L707 304.12 Z" fill="#736652" stroke="#736652" stroke-width="1" stroke-linejoin="round"/>
+<text x="749" y="313" text-anchor="middle" font-size="20" font-family="Consolas, Liberation Mono, monospace" fill="#736652">h4</text>
+<text x="887" y="313" text-anchor="middle" font-size="19" font-family="Consolas, Liberation Mono, monospace" fill="#736652">+5</text>
+<text x="406" y="370" text-anchor="start" font-size="18" font-family="Times New Roman, Liberation Serif, serif" fill="#312820">Two leading lines per depth. Higher scores favour White.</text>
+<text x="406" y="395" text-anchor="start" font-size="18" font-family="Times New Roman, Liberation Serif, serif" fill="#312820">Gold squares show destinations for the first knight move.</text>
+</svg>
