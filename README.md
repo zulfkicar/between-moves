@@ -1,6 +1,8 @@
-# Between Moves: A Chess Engine You Can Explore
+# Between Moves: Exploring the Search Tree of a Chess Engine
 
-When a chess engine suggests a move, the score alone doesn’t tell you which replies it considered. I built Between Moves so I could play a game, pause at a position and follow the search that led to the next move.
+In the position below, my chess engine chose a different knight move each time I let it look one turn further ahead. I built Between Moves to see which replies changed its evaluation.
+
+You can play against the engine, pause at a position and explore the moves it examined. Trying an alternative line does not change the game.
 
 [Play in the browser](https://zulfkicar.github.io/playground/chess/) · [Search code](search.js) · [Search experiments](BENCHMARK.md)
 
@@ -12,7 +14,7 @@ Select a piece and a highlighted square. After the engine replies, open **Explor
 
 The engine searches one move at a time, looking further ahead on each pass. It skips branches that can’t improve the result and saves earlier calculations when it reaches the same position again. The explorer shows a sample of the moves it actually examined.
 
-## How a deeper search changes the move
+## One position at three search depths
 
 I used this position to compare three search depths. White is to move.
 
@@ -20,7 +22,13 @@ I used this position to compare three search depths. White is to move.
 rnbqk1nr/pp1p1p1p/2pb4/4p1p1/6P1/2PPP3/PP3P1P/RNBQKBNR w KQkq g6 0 5
 ```
 
-The line above describes the board in Forsyth–Edwards Notation (FEN). Each player’s turn adds one level to the search. At depth one the engine picked Nd2, tied with Nf3. At depth two it preferred Nf3. At depth three it picked Nh3.
+The line above describes the position in Forsyth–Edwards Notation (FEN). Each level adds one turn by either White or Black.
+
+| Depth | How far the engine looks | Move selected |
+|---:|---|---|
+| 1 | White’s move | Nd2, tied with Nf3 |
+| 2 | Black’s reply | Nf3 |
+| 3 | White’s response to that reply | Nh3 |
 
 ![White to move, with the two leading lines at each depth. The best line at depth three is Nh3, Na6, Nd2.](reports/depth.svg)
 
